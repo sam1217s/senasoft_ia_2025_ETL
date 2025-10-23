@@ -1,0 +1,15 @@
+REPORTE EJECUTIVO - ANÁLISIS DE PROBLEMAS COMUNITARIOS
+======================================================================
+Total de reportes analizados: 10000
+
+DISTRIBUCIÓN POR CATEGORÍA:
+  • Educación: 3033 (30.3%)
+  • Salud: 1827 (18.3%)
+  • Medio Ambiente: 3332 (33.3%)
+  • Seguridad: 1808 (18.1%)
+
+HALLAZGOS PRINCIPALES:
+  • Categoría más frecuente: Medio Ambiente
+  • Reportes urgentes: 49.8%
+  • Reportes rurales: 49.3%
+  • Comunidades con internet: 51.0%
