@@ -50,7 +50,7 @@ def cargar_datos():
     print("ENTRENAMIENTO DE MODELO - CLASIFICACIÓN DE COMENTARIOS (v4)")
     print("=" * 70)
     
-    df = pd.read_csv("resultados_final/dataset_comunidades_limpio_expandido.csv")
+    df = pd.read_csv("resultados_final/dataset_comunidades_limpio_extendido.csv")
     print(f"\n📊 Dataset cargado: {len(df)} registros")
     print(f"Columnas: {df.columns.tolist()}")
 
